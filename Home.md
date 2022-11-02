@@ -1,1 +1,1 @@
-Welcome to the ManualesUsuarioTITEC2 wiki!
+Bienvenido a los manuales de usuario !!!
