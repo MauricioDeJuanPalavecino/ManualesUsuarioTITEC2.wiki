@@ -1,0 +1,113 @@
+# Introducción
+El presente manual de operación tiene como fin explicar al usuario que debe realizar operaciones a nivel de administrador en el servidor, al nivel de entendimiento básico sobre las tareas que existen, entre estas están, como realizar indexaciones de información a la base de datos, como cambiar cosas en la base de datos, como iniciar el servidor, entre otras. También se tiene en cuenta que el usuario de operación ya realizó los pasos para montar el servidor de manera correcta y clara y este podrá trabajar con las operaciones básicas desde conectarse hasta cambios grandes en MySQL.
+
+## 1. Cómo conectarse al servidor
+El primer paso sobre este manual de usuario es saber como conectarse al servidor, para esto debemos ingresar directamente al servidor usando nuestras credenciales, teniendo activado con EDU VPN la conexión a la universidad, en nuestro caso usaremos las credenciales obtenidas por el grupo 1, las cuales se pueden ver en la siguiente forma:
+
+[Imagen eduVPN]
+
+[Imagen conexión al servidor]
+
+Esto se puede hacer con los comandos:
+
+`ssh [username]@[ip_servidor]`
+
+`Password: [pass]`
+
+Donde `[username]` es el usuario que nos dieron, según la credencial a la que estemos ingresando y `[pass]` es la contraseña.
+
+
+## 2. Cómo conectarse a la base de datos
+Una vez dentro del servidor, podemos iniciar sesión en la base de datos usando el siguiente comando:
+
+`mysql -u [username] -p`
+
+`Password: [pass]`
+
+Donde `[username]` es el usuario que nos dieron, según la credencial a la que estemos ingresando y `[pass]` es la contraseña. Esto se ve reflejado en la siguiente imagen:
+
+[Imagen inicio base de datos]
+
+## 3. Cómo usar la base de datos y ver las tablas existentes
+Una vez dentro de la base de datos debemos usar los siguientes comandos para pensar y realizar algunas operaciones básicas del servicio de MySQL
+
+`Use database bdgrupo1_v2`
+
+`show tables;`
+
+También tenemos el ejemplo en la siguiente imagen:
+
+[Imagen uso base datos]
+
+## 4. Cómo seleccionar algunas cosas en la base de datos
+En la base de datos podemos realizar muchas operaciones para seleccionar algunas cosas que queremos ver en el aplicativo, por lo que veremos algunos ejemplos básicos con el comando `SELECT`, en el caso de querer usarlo:
+
+[Imagenes select]
+
+Si se quiere ver más formas de usar el comando `SELECT`, podemos ver esta página: [Mayores usos de comando SELECT](https://hazloexpress.com/sentencia-select/#:~:text=Descripci%C3%B3n,campos%20queremos%20incluir%20y%20excluir.).
+
+## 5. Cómo hacer actualizaciones en la base de datos
+También en la base de datos podemos realizar actualizaciones de algunos datos, para esto se recomienda usar primero el comando:
+
+`DESCRIBE[Table];`
+
+Donde `[Table]` es la tabla asociada a la que queremos ver los atributos, y luego de esto, podemos usar el comando `UPDATE` como se ven en los siguientes ejemplos:
+
+[Imagen ejemplos UPDATE]
+
+Si deseamos conocer mayor información sobre el comando `UPDATE`, podemos visitar esta página: [Comando UPDATE ejemplos](https://www.anerbarrena.com/mysql-update-5183/).
+
+## 6. Cómo borrar datos en la base de datos
+En caso de tener que eliminar uno o más datos, se usa el comando `DELETE` el cual permite eliminar datos que cumplan con una condición en particular. En las siguientes imágenes hay ejemplos de este proceso:
+
+[Imagenes DELETE]
+
+Si deseamos conocer mayor información sobre el comando `DELETE`, podemos visitar esta página: [Comando delete: ejemplos de uso](https://www.anerbarrena.com/mysql-delete-5148/).
+
+## 7. Cómo hacer indexaciones en la base de datos
+Para realizar indexaciones en la base de datos debemos usar el comando INSERT, según lo que necesitemos indexar, podrían pedirnos ingresar más talleres a la base de datos, por lo que tenemos que ingresar datos como en el ejemplo siguiente:
+
+[imagen INSERT 1]
+
+Siempre debe existir una persona en la tabla persona, para hacer indexaciones vista en la imagen anterior, También debemos ingresar horarios:
+
+[imagen INSERT 2]
+
+En otro caso, si deseamos ingresar imágenes en la base de datos debemos poner el nombre de la imagen en la base de datos, como se muestra en la próxima imagen:
+
+[imagen INSERT 3]
+
+Finalmente si buscamos ingresar una imagen podemos verla en la sección del **“Manual de usuarios de mantención”**, en la sección sobre **“¿Cómo ingresar una imagen para que se vea reflejada en el taller?”**
+
+## 8. Cómo salir de la base de datos
+Una vez realizados todos los procedimientos dentro de la base de datos, para salir de esta se utiliza el comando `exit` la cual finaliza la sesión de MySQL y regresa al servidor. En la siguiente imagen, se aprecia este proceso:
+
+[imagen exit base de datos]
+
+## 9. Cómo iniciar el servicio de la REST-API
+Para iniciar el servicio de la REST-API, es necesario entrar a la carpeta SERVER/src y ejecutar el servicio. Para ello se usan los comandos:
+
+`cd SERVER/`
+
+`cd src/`
+
+`npm run dev`
+
+Este proceso se aprecia de mejor manera en la imagen siguiente:
+
+[Imagen inicio servicio]
+
+## 10. Tengo problemas con la conexión del servidor, ¿Cómo puedo apagar el servicio, en este caso, si estamos cambiando cosas en modo desarrollo?
+En un caso de que se nos caiga la conexión al servidor y estemos cambiando cosas en modo desarrollo podemos usar el comando `top` en el servidor de _CentOS 7_, para buscar el archivo:
+
+[imagen apagado 1]
+
+Si nuestro servicio no aparece podemos buscar apretando la `u` y poniendo el `user` en el cual estamos ingresados como en la siguiente imagen:
+
+[imagen apagado 2]
+
+Para concluir esto, debemos ver el servicio que diga `Node`, o `npm run dev`, y poner la `k` seguido del `PID`, que es la `id` del proceso al cual debemos eliminar como en la imagen:
+
+[imagen apagado 3]
+
+Si todo sale correctamente podemos correr el comando `npm run dev` como se vio en la subsección anterior y si el paso es correcto sabremos podremos seguir trabajando sin problemas. También para salir solo debemos presionar la q de nuestro teclado y saldremos a la consola normalmente.
