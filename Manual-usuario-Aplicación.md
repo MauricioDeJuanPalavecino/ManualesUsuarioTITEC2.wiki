@@ -1,8 +1,10 @@
-# Introducción
+# Manual de usuario de la aplicación
+
+## 1.- Introducción
 
 El siguiente manual se elabora con el fin de poder brindar al usuario final un manejo y conocimiento adecuado de la aplicación, facilitando la navegación dentro de sus funciones con pantallazos intuitivos para una mejor comprensión de esta.
 
-## 1.- Menú de inicio de la aplicación
+## 2.- Menú de inicio de la aplicación
 Al ingresar a la aplicación se ve este apartado del menú de inicio en el cual se encuentran tres botones importantes de la aplicación. Esto son:
 - Ver talleres disponibles
 - Ver mis solicitudes
@@ -13,7 +15,7 @@ A continuación se detalla el flujo de cada una de ellas para su entendimiento. 
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/menu-inicio-de-la-app.png">
 </p>
 
-## 2.- Ver talleres disponibles
+## 3.- Ver talleres disponibles
 En este apartado se despliegan todos los talleres que se encuentran disponibles dentro de la Corporación Municipal de Deportes Quintero como se visualiza en la siguiente imagen.
 
 <p align="center">
@@ -42,7 +44,7 @@ Al desplazarse hacia abajo del todo dentro de la aplicación y haber visualizado
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular-al-taller.png">
 </p>
 
-## 4.- Postular a un taller
+## 5.- Postular a un taller
 Una vez ya presionado el botón se verá en la aplicación los campos de datos requeridos para realizar la postulación al taller, como se ve a continuación.
  
 <p align="center">
@@ -69,7 +71,7 @@ Posteriormente a haber ingresado la información requerida, al presionar el bot�
 
 En la pantalla de la imagen anterior, usted puede presionar el botón “Volver al inicio” encerrado en verde para regresar al Menú de inicio de la aplicación.
 
-## 5.- Ver mis solicitudes
+## 6.- Ver mis solicitudes
 Para ingresar a ver las solicitudes hechas por usted u otra persona, debe ir al “Menú de inicio” de la aplicación y presionar el botón “Ver mis solicitudes”, encerrado en verde en la imagen de a continuación. 
 
 <p align="center">
@@ -88,7 +90,7 @@ Prontamente al ingresar el rut, usted podrá presionar el botón “Ver Mis Soli
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/talleres-que-ha-postulado-la-persona.png">
 </p>
 
-## 6.- Regresar a la pantalla anterior
+## 7.- Regresar a la pantalla anterior
 Para regresar a la pantalla anterior, en todas las secciones de la aplicación a excepción del Menú de inicio, se encuentra un botón para regresar. Esto se ve reflejado en la imagen de abajo encerrada en color verde.
 
 <p align="center">
@@ -96,7 +98,7 @@ Para regresar a la pantalla anterior, en todas las secciones de la aplicación a
 </p>
 
 
-## 7.- Ver preguntas frecuentes de la aplicación
+## 8.- Ver preguntas frecuentes de la aplicación
 Para que usted pueda ver las preguntas frecuentes de la aplicación, en el Menú de inicio se encuentra un botón que dice “Ver preguntas frecuentes sobre la aplicación” que puede ver en la imagen de abajo.
 
 <p align="center">
