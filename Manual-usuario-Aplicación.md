@@ -12,3 +12,24 @@ A continuación se detalla el flujo de cada una de ellas para su entendimiento. 
 <p align="center">
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/menu-inicio-de-la-app.png">
 </p>
+
+## 2.- Ver talleres disponibles
+En este apartado se despliegan todos los talleres que se encuentran disponibles dentro de la Corporación Municipal de Deportes Quintero como se visualiza en la siguiente imagen.
+
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/talleres-disponibles-dentro-app.png">
+</p>
+ 
+Cada taller aparece junto a su información resumida. Para poder ver más detalles acerca de este se presiona el botón “Más detalles” encerrado en un círculo verde, como se muestra a continuación.
+
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-ver-mas-detalles-taller.png">
+</p>
+
+## 3.- Ver detalles del taller
+Luego de ingresar por medio del botón mencionado anteriormente, se podrán ver todos los detalles del taller como aparece en la siguiente imagen.
+ 
+
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/detalles-del-taller-basket.png">
+</p>
