@@ -1,8 +1,8 @@
-## Introducción
+# Introducción
 
 El siguiente manual se elabora con el fin de poder brindar al usuario final un manejo y conocimiento adecuado de la aplicación, facilitando la navegación dentro de sus funciones con pantallazos intuitivos para una mejor comprensión de esta.
 
-### Menú de inicio de la aplicación
+## 1.- Menú de inicio de la aplicación
 Al ingresar a la aplicación se ve este apartado del menú de inicio en el cual se encuentran tres botones importantes de la aplicación. Esto son:
 - Ver talleres disponibles
 - Ver mis solicitudes
