@@ -1,0 +1,4 @@
+# Introductoria a los manuales de usuario
+
+## En está sección se tomarán en cuenta manuales de usuario tanto de la aplicación móvil, como de operación y de mantención, el manual de usuario de la aplicación móvil radica en darle a la persona que usa la aplicación a un nivel de entendimiento básico al realizar postulaciones, ver talleres y sus detalles, además de ver su estado de postulación. Por otro lado, lo que concierne al manual de usuario de operación, es explicarle a la persona que debe realizar indexaciones de talleres, todo en esto en un hipotético caso de que no se ingrese por alguna otra aplicación hecha por otro grupo perteneciente a la asignatura, ver como cambiar la postulación de una persona si esta es aceptada, como meterse al servidor de base para hacer cambios, entre otras cosas. Por último al usuario de mantención, se le explicará como hacer backups y restaurar cosas en caso de pérdidas para evitar situaciones incómodas de pérdida de información.
+
