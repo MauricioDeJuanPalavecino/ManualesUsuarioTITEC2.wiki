@@ -41,20 +41,20 @@ Al desplazarse hacia abajo del todo dentro de la aplicación y haber visualizado
 
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular-al-taller.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular-al-taller-up.png">
 </p>
 
 ## 5.- Postular a un taller
 Una vez ya presionado el botón se verá en la aplicación los campos de datos requeridos para realizar la postulación al taller, como se ve a continuación.
  
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/postulacion-a-taller-e-info-requerida.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/postulacion-a-taller-e-info-requerida-up.png">
 </p>
 
 Después de que usted haya ingresado todos los campos obligatorios, los cuales son aquellos que no tienen entre paréntesis “opcional”, usted podrá realizar la postulación al taller mediante el botón “Postular”, que se muestra encerrado en verde en la imagen de abajo.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular-up.png">
 </p>
 
 Posteriormente a haber ingresado la información requerida, al presionar el botón “Postular”, la aplicación le mostrará un mensaje de confirmación para enviar su postulación, que puede se ver en la figura de abajo. Donde tiene la opción de “Cancelar” para volver a la postulación y así cambiar sus datos o no tan solo no enviarla. Por otro lado, tiene el botón de “Confirmar”, en el cuál, al presionarlo enviará los datos que ingresó para entrar al taller enviándolo a una pantalla donde se le mostrará un mensaje de éxito al haber ingresado todos sus datos correctamente, como se ve en la imagen siguiente a esta.
@@ -87,7 +87,7 @@ Luego de presionar este botón, le aparecerá en la pantalla la vista de la imag
 Prontamente al ingresar el rut, usted podrá presionar el botón “Ver Mis Solicitudes”, encerrado en verde vista en la imagen anterior. Por consiguiente a esto, le aparecerán todos los talleres a los que ha postulado usted o el rut de la persona seleccionada como se puede ver a continuación.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/talleres-que-ha-postulado-la-persona.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/talleres-que-ha-postulado-la-persona-up.png">
 </p>
 
 ## 7.- Regresar a la pantalla anterior
