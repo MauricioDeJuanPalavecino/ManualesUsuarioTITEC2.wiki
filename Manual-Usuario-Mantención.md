@@ -4,7 +4,11 @@ Este manual tiene como objetivo explicar las tareas principales para la mantenci
 ## 1. Cómo actualizar la Rest API en producción
 Para actualizar un cambio en la Rest API en producción debemos conectarnos al servidor con nuestras credenciales, la forma de cómo hacerlo está en el manual de usuario de operación en la sección de **“Cómo conectarse al servidor”**, luego de esto nos ubicamos en la carpeta de la rest api en TITEC1-APIREST, para luego traer cambios si es los hemos hecho en el servidor, debemos estar verificados en el repositorio para traerlos:
 
-![](https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Picture1.png?raw=true)
+
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Picture1.png?raw=true">
+</p>
+
 
 Recordar que hay que usar un `sudo git pull` para ejecutar este trabajo, aquí se nos exigirá nuestras credenciales de GitHub, poniendo todo correctamente, nos aparecerá lo visto en la imagen anterior. En caso de no tener actualizado el repositorio nos trae los cambios hechos en desarrollo.
 
