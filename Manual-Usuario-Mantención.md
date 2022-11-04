@@ -49,7 +49,7 @@ Lo que es `prueba_backup` y `prueba_backup.sql` podemos definirlo nosotros segú
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Picture5.png?raw=true">
 </p>
 
-## 4.Cómo respaldar algún cambio hecho en la Rest API  en producción
+## 4. Cómo respaldar algún cambio hecho en la Rest API  en producción
 Teniendo en cuenta que si realizamos algún cambio importante en la base de datos, debemos respaldar nuestros cambios en GitHub, para esto vamos a respaldar el archivo creado de la base de datos creada, para esto nos colocamos en SERVER y ponemos lo siguiente:
 
 `git add`
@@ -70,3 +70,28 @@ Finalmente, si se guardaron las cosas bien nos mostrará como la siguiente image
 <p align="center">
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Picture7.png?raw=true">
 </p>
+
+## 5. Cómo ingresar una imagen para que se vea reflejada en el taller
+Para ingresar una nueva imagen y que esta se vea reflejada en el taller usaremos los datos que indexamos en el **manual de operación** ya preparados con anterioridad, como ejemplo, para esto veremos en primera instancia donde esta ubicado el taller con la la siguiente imagen:
+
+[Imagen 7 - Figura 135]
+
+Al ver que tenemos la imagen no disponible lo que haremos con será subir directamente al GitHub, una imagen llamada _golf.jpg_, la siguiente imagen, lo representa:
+
+[Imagen 8 - Figura 136]
+
+Ahora debemos subir al repositorio de TITEC1-APIREST la imagen correspondiente, la cual es este de aca: [Repositorio REST API](https://github.com/DarkHandler/TITEC1-APIREST), luego debemos dirigirnos a la carpeta img, la cual se en encuentra en la siguiente ruta:
+
+[Imagen 9 - Figura 137]
+
+En el botón que dice add file debemos hacer click y clickear en `Upload Files`, en la imagen a continuación, debería quedarnos lo siguiente:
+
+[Imagen 10 - Figura 138]
+
+Debemos seleccionar en “choose your files” y seleccionar la imagen de “golf.jpg” que descargamos, aquí será subida directamente a GitHub, cuando estemos listos clickeamos “Commit changes”, como se ve en la imagen, quedará unificada a la RESTAPI:
+
+[Imagen 11 - Figura 139]
+
+Por último debemos realizar con el comando `git pull` visto en la primera sección de este manual, y finalmente quedaría visible:
+
+[Imagen 12 - Figura 140]
