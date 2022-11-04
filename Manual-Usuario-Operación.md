@@ -4,9 +4,13 @@ El presente manual de operación tiene como fin explicar al usuario que debe rea
 ## 1. Cómo conectarse al servidor
 El primer paso sobre este manual de usuario es saber como conectarse al servidor, para esto debemos ingresar directamente al servidor usando nuestras credenciales, teniendo activado con EDU VPN la conexión a la universidad, en nuestro caso usaremos las credenciales obtenidas por el grupo 1, las cuales se pueden ver en la siguiente forma:
 
-![Edu Vpn conexión](https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Operacion/Imagen1.png?raw=true)
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Operacion/Imagen1.png?raw=true">
+</p>
 
-![Ingreso con credenciales al servidor conexión ssh](https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Operacion/Imagen2.png?raw=true)
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Operacion/Imagen2.png?raw=true">
+</p>
 
 Esto se puede hacer con los comandos:
 
