@@ -87,7 +87,7 @@ Luego de presionar este botón, le aparecerá en la pantalla la vista de la imag
 Prontamente al ingresar el rut, usted podrá presionar el botón “Ver Mis Solicitudes”, encerrado en verde vista en la imagen anterior. Por consiguiente a esto, le aparecerán todos los talleres a los que ha postulado usted o el rut de la persona seleccionada como se puede ver a continuación.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture12.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture12.jpg">
 </p>
 
 ## 7.- Regresar a la pantalla anterior
