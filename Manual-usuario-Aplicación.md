@@ -12,7 +12,7 @@ Al ingresar a la aplicación se ve este apartado del menú de inicio en el cual 
 A continuación se detalla el flujo de cada una de ellas para su entendimiento. Empezando por “Ver talleres disponibles” al presionar aquel botón encerrado en verde, que se muestra en la siguiente imagen del menú principal de la aplicación.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/menu-inicio-de-la-app.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture1.png">
 </p>
 
 ## 3.- Ver talleres disponibles
