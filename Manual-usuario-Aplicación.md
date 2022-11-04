@@ -19,13 +19,13 @@ A continuación se detalla el flujo de cada una de ellas para su entendimiento. 
 En este apartado se despliegan todos los talleres que se encuentran disponibles dentro de la Corporación Municipal de Deportes Quintero como se visualiza en la siguiente imagen.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/talleres-disponibles-dentro-app.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture2.png">
 </p>
  
 Cada taller aparece junto a su información resumida. Para poder ver más detalles acerca de este se presiona el botón “Más detalles” encerrado en un círculo verde, como se muestra a continuación.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-ver-mas-detalles-taller.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture3.png">
 </p>
 
 ## 3.- Ver detalles del taller
@@ -33,7 +33,7 @@ Luego de ingresar por medio del botón mencionado anteriormente, se podrán ver 
  
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/detalles-del-taller-basket.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture4.png">
 </p>
 
 
@@ -41,31 +41,31 @@ Al desplazarse hacia abajo del todo dentro de la aplicación y haber visualizado
 
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular-al-taller-up.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture5.png">
 </p>
 
 ## 5.- Postular a un taller
 Una vez ya presionado el botón se verá en la aplicación los campos de datos requeridos para realizar la postulación al taller, como se ve a continuación.
  
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/postulacion-a-taller-e-info-requerida-up.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture6.png">
 </p>
 
 Después de que usted haya ingresado todos los campos obligatorios, los cuales son aquellos que no tienen entre paréntesis “opcional”, usted podrá realizar la postulación al taller mediante el botón “Postular”, que se muestra encerrado en verde en la imagen de abajo.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-postular-up.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture7.png">
 </p>
 
 Posteriormente a haber ingresado la información requerida, al presionar el botón “Postular”, la aplicación le mostrará un mensaje de confirmación para enviar su postulación, que puede se ver en la figura de abajo. Donde tiene la opción de “Cancelar” para volver a la postulación y así cambiar sus datos o no tan solo no enviarla. Por otro lado, tiene el botón de “Confirmar”, en el cuál, al presionarlo enviará los datos que ingresó para entrar al taller enviándolo a una pantalla donde se le mostrará un mensaje de éxito al haber ingresado todos sus datos correctamente, como se ve en la imagen siguiente a esta.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/mensaje-confirmacion-envio-form-postulacion.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture8.png">
 </p>
 
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/pantalla-exito-al-enviar-form.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture9.png">
 </p>
 
 
@@ -75,26 +75,26 @@ En la pantalla de la imagen anterior, usted puede presionar el botón “Volver 
 Para ingresar a ver las solicitudes hechas por usted u otra persona, debe ir al “Menú de inicio” de la aplicación y presionar el botón “Ver mis solicitudes”, encerrado en verde en la imagen de a continuación. 
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-ver-mis-solicitudes.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture10.png">
 </p>
 
 Luego de presionar este botón, le aparecerá en la pantalla la vista de la imagen que aparece abajo. En está vista usted podrá ingresar un rut con el formato indicado en el campo requerido.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/pantalla-ingresar-rut-ver-solicitudes-postulacion.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture11.png">
 </p>
 
 Prontamente al ingresar el rut, usted podrá presionar el botón “Ver Mis Solicitudes”, encerrado en verde vista en la imagen anterior. Por consiguiente a esto, le aparecerán todos los talleres a los que ha postulado usted o el rut de la persona seleccionada como se puede ver a continuación.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/talleres-que-ha-postulado-la-persona-up.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture12.png">
 </p>
 
 ## 7.- Regresar a la pantalla anterior
 Para regresar a la pantalla anterior, en todas las secciones de la aplicación a excepción del Menú de inicio, se encuentra un botón para regresar. Esto se ve reflejado en la imagen de abajo encerrada en color verde.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-regresar-pantalla.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture13.png">
 </p>
 
 
@@ -102,12 +102,12 @@ Para regresar a la pantalla anterior, en todas las secciones de la aplicación a
 Para que usted pueda ver las preguntas frecuentes de la aplicación, en el Menú de inicio se encuentra un botón que dice “Ver preguntas frecuentes sobre la aplicación” que puede ver en la imagen de abajo.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/boton-ingresar-preguntas-frecuentes.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture14.png">
 </p>
 
 
 Al presionar el botón, se le mostrará una pantalla en el cuál se le verá un documento en formato PDF, en el cuál se encuentra toda la información acerca de las preguntas de la aplicación. Está pantalla se visualizará como se ve en la imagen de abajo.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/pantalla-preguntas-frecuentes-de-la-app.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture15.png">
 </p>
