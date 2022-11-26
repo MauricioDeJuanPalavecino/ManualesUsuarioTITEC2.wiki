@@ -107,3 +107,13 @@ Por último debemos realizar con el comando `git pull` visto en la primera secci
 <p align="center">
   <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Picture12.png?raw=true">
 </p>
+
+## 6. Cómo monitorear rápidamente los cambios
+Docker integrado con Jenkins no permite hacer respaldos de la imagen, por lo que se deberá implementar de nuevo como se vió en la **sección de preparación del ambiente**, sin embargo, si estamos integrando el proyecto y no queremos verlo cada 15 minutos, podemos hacer click en _“Construir ahora”_, y ver los cambios realizados si es que los hay:
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Imagen13.png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Mantencion/Imagen14.png?raw=true">
+</p>
