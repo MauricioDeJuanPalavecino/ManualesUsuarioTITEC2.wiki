@@ -94,7 +94,7 @@ Prontamente al ingresar el rut, usted podrá presionar el botón “Ver Mis Soli
 Para regresar a la pantalla anterior, en todas las secciones de la aplicación a excepción del Menú de inicio, se encuentra un botón para regresar. Esto se ve reflejado en la imagen de abajo encerrada en color verde.
 
 <p align="center">
-  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Picture13.png">
+  <img src="https://github.com/MauricioDeJuanPalavecino/ManualesUsuarioTITEC2/blob/main/Imagenes%20Manual%20de%20Aplicacion/Imagen13.png">
 </p>
 
 
